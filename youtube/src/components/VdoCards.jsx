@@ -19,4 +19,14 @@ const VdoCards = ({ info }) => {
   );
 };
 
+
+// Higher Order Component
+export const AdVideoCard = ({ info }) => {
+  return (
+    <div className="p-1 m-1 border border-pink-600">
+      <VdoCards info={info} />
+    </div>
+  );
+};
+
 export default VdoCards;
