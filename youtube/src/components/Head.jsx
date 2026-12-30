@@ -98,7 +98,7 @@ const Head = () => {
       <div className="col-span-1">
         <img
           className="flex items-center justify-center h-8"
-          src="https://www.iconpacks.net/icons/2/free-user-icon-3296-thumb.png"
+          src="https://img.icons8.com/stickers/1200/user.jpg"
           alt="user icon"
         />
       </div>
