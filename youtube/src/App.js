@@ -6,6 +6,7 @@ import { Provider } from "react-redux";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import MainContainer from "./components/MainContainer";
 import WatchPage from "./components/WatchPage";
+import Demo from "./components/Demo";
 
 const PageNotFound = () => (
   <div className="p-4">
@@ -26,6 +27,10 @@ const appRouter = createBrowserRouter([
       {
         path: "watch/:videoId",
         element: <WatchPage />,
+      },
+      {
+        path: "demo",
+        element: <Demo />,
       },
       {
         path: "*",
